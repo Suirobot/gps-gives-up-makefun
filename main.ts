@@ -11,12 +11,14 @@ import { dirname } from "node:path";
 
 const OUT = "/output/entry.txt";
 
-// The line, beat by beat: a normal arrival announcement first,
-// then the count of ignored instructions, then the surrender.
+// The line, beat by beat: a perfectly normal turn instruction
+// first, then the flat admission that the driver has overruled it
+// eleven times, then the surrender — it reclassifies the cow path
+// as the destination and turns itself off.
 const PARTS = [
-  "You have arrived at your seventh U-turn.",
-  "I am not recalculating again.",
-  "From here, you and the cow path are on your own.",
+  "In 200 metres, turn left. Or don't —",
+  "you've overruled me eleven times,",
+  "so I'm calling this cow path your destination and turning myself off.",
 ];
 const LINE = PARTS.join(" ");
 
